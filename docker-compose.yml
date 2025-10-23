@@ -24,7 +24,7 @@ services:
       - springboot-mysql-net
 
   frontend:
-    image: lakshminarayanamandava/docker-frontend-task:latest
+    image: lakshminarayanamandava/docker-frontend-task1:latest
     container_name: react
     ports:
       - "3000:80"

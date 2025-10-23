@@ -37,4 +37,4 @@ jobs:
           context: ./reactfrontend
           file: ./reactfrontend/Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-frontend-task:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-frontend-task1:latest
